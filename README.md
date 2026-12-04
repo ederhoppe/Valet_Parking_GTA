@@ -1,2 +1,2 @@
 seriamente 2.0 = 
-gear veterano = 
+gear veterano = /7,026,904
