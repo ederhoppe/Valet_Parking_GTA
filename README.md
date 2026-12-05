@@ -1,3 +1,3 @@
-seriamente 2.0 = 5005 /
+seriamente 2.0 = 5091 / 100,000
 gear veterano = 420, 323 / 7,026,904
 03/12/26
