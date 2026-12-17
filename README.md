@@ -10,6 +10,6 @@ seriamente 2.0 = 6967
 gear Veterano = 824,190
 10/12/26
 
-seriamente 2.0
-gear Veterano 
+seriamente 2.0 = 10,100
+gear Veterano = 1,115,834
 15/12/26
